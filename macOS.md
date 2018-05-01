@@ -6,7 +6,7 @@
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-2. Install [Node.js](https://nodejs.org) and FFmpeg
+2. Install [Node.js](https://nodejs.org) and [FFmpeg](https://www.ffmpeg.org)
 
 ```
 brew update
