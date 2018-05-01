@@ -2,6 +2,6 @@
 
 ## Getting Started
  
-### [[ How to setup a Discord Application | Setting-up-a-Discord-Application ]]
+### [[ Setup a Discord Application | Setting-up-a-Discord-Application ]]
 ### [[ Configuration | Configuration ]]
 ### [[ Installation | Installation ]]
