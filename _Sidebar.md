@@ -3,4 +3,5 @@
 ### [[ Setup Discord Application | Setting-up-a-Discord-Application ]]
 ### [[ Configuration | Configuration ]]
 ### [[ Installation | Installation ]]
+  + [[ Unix | Unix ]]
   + [[ macOS | macOS ]]
