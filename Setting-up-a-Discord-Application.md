@@ -1,5 +1,3 @@
-# Setting up a Discord Application
-
 1. Go to the [Discord developer pages for applications](https://discordapp.com/developers/applications/me). Log in to your Discord account if necessary.
 
 
