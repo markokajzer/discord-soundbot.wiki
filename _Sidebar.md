@@ -5,3 +5,4 @@
 ### [[ Installation | Installation ]]
   + [[ Unix | Unix ]]
   + [[ macOS | macOS ]]
+  + [[ Windows | Windows ]]
