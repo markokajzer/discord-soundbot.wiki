@@ -1,6 +1,6 @@
 0. Open the Terminal
 
-1. Install [Homebrew](https://brew.sh/)
+1. Install [Homebrew](https://brew.sh)
 
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
@@ -9,12 +9,13 @@
 2. Install [Node.js](https://nodejs.org)
 
 ```
+brew update
 brew install node
 ```
 
 3. Clone the repository
 
-```shell
+```
 cd ~
 https://github.com/markokajzer/discord-soundbot.git
 ```
@@ -32,7 +33,7 @@ npm install
 cp config/config.example.json config/config.json
 ```
 
-6. Enter Client ID and Token into the config.json as described [here](https://github.com/markokajzer/discord-soundbot#configuration).
+6. Enter Client ID and Token into the config.json as described [here](https://github.com/markokajzer/discord-soundbot#configuration)
 
 7. Start the bot.
 
