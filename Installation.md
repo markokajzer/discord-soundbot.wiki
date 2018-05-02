@@ -11,6 +11,6 @@ It is **highly recommended** that you use a Linux machine (such as your Raspberr
 
 The installation slightly varies for each platform. Choose your platform below.
 
-**[[ Unix |Unix]]**  
-**[[ macOS |macOS]]**  
-**[[ Windows |Windows]]**
+**[[ Unix | Unix ]]**  
+**[[ macOS | macOS ]]**  
+**[[ Windows | Windows ]]**
