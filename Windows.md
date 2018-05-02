@@ -1,4 +1,8 @@
-The installation on Windows is a little bit more involved compared to the other platforms. If you have a MacBook, a Linux machine, or a Raspberry Pi lying around, I personally **highly recommend** using that instead. I myself encountered some errors on my test machine and could not continue. However, the described guide should work and bring the bot online on your Windows PC. 
+### Note
+
+The installation on Windows is a little bit more involved compared to the other platforms. I myself encountered some errors on my test machine and could not continue. However, the described guide should work and bring the bot online on your Windows PC. 
+
+If you have a MacBook, a Linux machine, or a Raspberry Pi lying around, I personally **highly recommend** using that instead. 
 
 
 ### Guide
