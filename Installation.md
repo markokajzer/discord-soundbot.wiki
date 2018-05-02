@@ -7,6 +7,8 @@
 
 ## Detailed Guide
 
+It is **highly recommended** that you use a Linux machine (such as your Raspberry Pi) or macOS.
+
 The installation slightly varies for each platform. Choose your platform below.
 
 **[[ Unix |Unix]]**  
