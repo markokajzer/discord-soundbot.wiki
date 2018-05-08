@@ -27,6 +27,8 @@ cd discord-soundbot
 npm install
 ```
 
+_Note: You can ignore messages about missing `peer dependencies` missing as they are optional._
+
 5. Copy the config
 
 ```
