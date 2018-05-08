@@ -20,14 +20,12 @@ cd ~
 git clone https://github.com/markokajzer/discord-soundbot.git
 ```
 
-4. Install the dependencies
+4. Install the dependencies. You can ignore messages about missing `peer dependencies` missing as they are optional.
 
 ```
 cd discord-soundbot
 npm install
 ```
-
-_Note: You can ignore messages about missing `peer dependencies` missing as they are optional._
 
 5. Copy the config
 
