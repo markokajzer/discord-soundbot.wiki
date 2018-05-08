@@ -17,7 +17,7 @@ brew install node ffmpeg
 
 ```
 cd ~
-https://github.com/markokajzer/discord-soundbot.git
+git clone https://github.com/markokajzer/discord-soundbot.git
 ```
 
 4. Install the dependencies
