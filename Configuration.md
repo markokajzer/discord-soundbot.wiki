@@ -1,4 +1,4 @@
-+ You can change the bot's language via the `language` options. Currently available locales are `fr` (French), `de` (German), `hu` (Hungarian), and `jp` (Japanese). The bot defaults to `en` (English).
++ You can change the bot's language via the `language` options. Currently available locales are `fr` (French), `de` (German), `hu` (Hungarian), and `ja` (Japanese). The bot defaults to `en` (English).
 + The bots prefix can be configured via `prefix`.
 + You can configure the accepted file formats (via the `acceptedExtensions` array) as well as the size of the accepted files (via the `maxiumumFileSize` given in bytes).
 + The bot's volume can be adjusted via `volume`, ranging from 0.0 to 1.0.
