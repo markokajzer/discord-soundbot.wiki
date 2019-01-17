@@ -1,1 +1,1 @@
-Need help? [Join Discord](https://discordapp.com/invite/JBw2BNx)!
+Need help? [Join us on Discord](https://discordapp.com/invite/JBw2BNx)!
