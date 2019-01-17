@@ -1,8 +1,8 @@
-+ You can change the bot's language via the `language` options. Currently available locales are `fr` (French), `de` (German), `hu` (Hungarian), and `ja` (Japanese). The bot defaults to `en` (English).
-+ The bots prefix can be configured via `prefix`.
-+ You can configure the accepted file formats (via the `acceptedExtensions` array) as well as the size of the accepted files (via the `maximumFileSize` given in bytes).
++ You can change the bot's language via the `language` options. Currently available locales are `fr` (French), `de` (German), `hu` (Hungarian), `ja` (Japanese), and `es` (Spanish). The bot defaults to `en` (English).
++ The bot's prefix can be configured via `prefix`.
++ You can configure the accepted file formats (via the `acceptedExtensions` array) as well as the size of the accepted files (via the `maximumFileSize` given in bytes, e.g. 1000000 for 1 MB).
 + The bot's volume can be adjusted via `volume`, ranging from 0.0 to 1.0.
-+ The bot can also automatically delete `!<sound>` messages for you to reduce channel spam. For this, set `deleteMessages` to `true`. Make sure the bot has the right permissions.
++ The bot can automatically delete `!<sound>` messages for you to reduce channel spam. For this, set `deleteMessages` to `true`. Make sure the bot has the right permissions.
 + To let the bot stay in the channel after playing sounds to reduce noise, you can set the `stayInChannel` configuration option. You can order the bot to leave the channel with `!leave`.
 + If you are super paranoid about the bot listening to you, you can set `deafen` to `true`.
 + You can set the bot's activity via the `game` options.
