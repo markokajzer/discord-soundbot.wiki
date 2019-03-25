@@ -1,6 +1,6 @@
 ## Quickstart
 
-+ As per [discord.js](https://github.com/discordjs/discord.js/tree/11.3.2#installation), **Node.js v6.0.0** or newer is required.
++ As per [discord.js](https://github.com/discordjs/discord.js/tree/11.3.2#installation), **Node.js v8.0.0** or newer is required.
 + **FFmpeg** is required for voice functionality.
 + Install the bot's dependencies with `npm install`.
 + Finally, run the bot with `npm start`.
