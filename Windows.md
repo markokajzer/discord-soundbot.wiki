@@ -35,7 +35,9 @@ If you have a machine that runs Linux, or macOS, or you have a Raspberry Pi lyin
 
     <img src="https://i.imgur.com/eFh2ugl.png" alt="Step 7" width="300">
 
-8. You should see a window that looks similar to the left picture below with the path `C:\WINDOWS\system32`. Install the `windows-build-tools` by typing in `npm install --global --production windows-build-tools` as shown in the screenshot. **!** This step will take some time. **!** In the end, it should look like the right picture below.
+8. You should see a window that looks similar to the left picture below with the path `C:\WINDOWS\system32`. Install the `windows-build-tools` by typing in `npm install --global --production windows-build-tools` as shown in the screenshot.  
+**!** This step will take some time. **!**  
+In the end, it should look like the second picture below.
 
     <img src="https://i.imgur.com/EirnoVK.png" alt="Step 8" width="350"><img src="https://i.imgur.com/oYMO1xI.png" alt="Step 8" width="350">
 
