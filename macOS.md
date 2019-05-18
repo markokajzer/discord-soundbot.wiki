@@ -6,11 +6,11 @@
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-2. Install [Node.js](https://nodejs.org) and [FFmpeg](https://www.ffmpeg.org)
+2. Install [Node.js](https://nodejs.org), [Yarn](https://yarnpkg.com/) and [FFmpeg](https://www.ffmpeg.org)
 
 ```
 brew update
-brew install node ffmpeg
+brew install node yarn ffmpeg
 ```
 
 3. Clone the repository
@@ -24,7 +24,7 @@ git clone https://github.com/markokajzer/discord-soundbot.git
 
 ```
 cd discord-soundbot
-npm install
+yarn install
 ```
 
 5. Copy the config
@@ -38,5 +38,5 @@ cp config/config.example.json config/config.json
 7. Start the bot.
 
 ```
-npm start
+yarn start
 ```
