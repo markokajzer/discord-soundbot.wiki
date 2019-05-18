@@ -1,11 +1,12 @@
 0. Open the Terminal
 
-1. Install [Node.js](https://nodejs.org) and [FFmpeg](https://www.ffmpeg.org)
+1. Install [Node.js](https://nodejs.org), [Yarn](https://yarnpkg.com/) and [FFmpeg](https://www.ffmpeg.org)
 
 ```
 sudo apt-get update
 curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y build-essential git nodejs ffmpeg
+sudo npm install -g yarn
 ```
 
 3. Clone the repository
@@ -19,7 +20,7 @@ git clone https://github.com/markokajzer/discord-soundbot.git
 
 ```
 cd discord-soundbot
-npm install
+yarn install
 ```
 
 5. Copy the config
@@ -33,5 +34,5 @@ cp config/config.example.json config/config.json
 7. Start the bot.
 
 ```
-npm start
+yarn start
 ```
