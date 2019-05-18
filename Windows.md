@@ -45,11 +45,11 @@ In the end, it should look like the second picture below.
 
     <img src="https://i.imgur.com/9vIl3SL.png" alt="Step 9" width="500">
 
-10. Install the remaining dependencies by executing the command `npm install`. You can ignore messages that some "peer dependencies" are missing, since they are optional.
+10. Install `yarn` with `npm install -g yarn`. Install the remaining dependencies by executing the command `yarn install`. You can ignore messages that some "peer dependencies" are missing, since they are optional.
 
     <img src="https://i.imgur.com/qUTnFko.png" alt="Step 10" width="500">
 
-11. Finally, start the bot with `npm start`. The bot should print a message similar to this.
+11. Finally, start the bot with `yarn start`. The bot should print a message similar to this.
 
 ```
 Use the following URL to let the bot join your server!
