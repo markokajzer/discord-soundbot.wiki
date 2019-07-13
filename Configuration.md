@@ -1,3 +1,5 @@
+# Configuration Options
+
 + You can change the bot's language via the `language` options. Currently available locales are `nl` (Dutch), `fr` (French), `de` (German), `hu` (Hungarian), `ja` (Japanese), and `es` (Spanish). The bot defaults to `en` (English).
 + The bot's prefix can be configured via `prefix`.
 + You can configure the accepted file formats (via the `acceptedExtensions` array) as well as the size of the accepted files (via the `maximumFileSize` given in bytes, e.g. 1000000 for 1 MB).
@@ -6,3 +8,8 @@
 + To let the bot stay in the channel after playing sounds to reduce noise, you can set the `stayInChannel` configuration option. You can order the bot to leave the channel with `!leave`.
 + If you are super paranoid about the bot listening to you, you can set `deafen` to `true`.
 + You can set the bot's activity via the `game` options.
+
+
+## Additional Commands
+
+You can also add additional commands you want the bot to have, see [here](../Commands).
