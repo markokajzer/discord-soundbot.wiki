@@ -1,4 +1,4 @@
-You can add additional commands to the bot, when using the npm package as described in the [README](../#using-npm).
+You can add additional commands to the bot when using the bot as a dependency as described in the [README](../#using-npm).
 
 ```js
 // ./commands/PongCommand.js
