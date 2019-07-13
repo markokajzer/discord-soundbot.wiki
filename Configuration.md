@@ -12,4 +12,4 @@
 
 ## Additional Commands
 
-You can also add additional commands you want the bot to have, see [here](../Commands).
+You can also add additional commands you want the bot to have, see [here](./Commands).
