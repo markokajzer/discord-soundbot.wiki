@@ -41,7 +41,7 @@ In the end, it should look like the second picture below.
 
     <img src="https://i.imgur.com/EirnoVK.png" alt="Step 8" width="350"><img src="https://i.imgur.com/oYMO1xI.png" alt="Step 8" width="350">
 
-9. Inside the command prompt, navigate to the folder where you unpacked the archive. This is done by using the `cd` command. In the screenshot below, the archive was unpacked on the desktop, so the correct command is `cd \Users\Marko\Desktop\discord-soundbot-1.0.2`.
+9. Inside the command prompt, navigate to the folder where you unpacked the archive. This is done by using the `cd` command. In the screenshot below, the archive was unpacked on the desktop, so the correct command is `cd \Users\Marko\Desktop\discord-soundbot-{VERSION}`.
 
     <img src="https://i.imgur.com/9vIl3SL.png" alt="Step 9" width="500">
 
