@@ -6,7 +6,7 @@
 + The bot's volume can be adjusted via `volume`, ranging from 0.0 to 1.0.
 + The bot can automatically delete `!<sound>` messages for you to reduce channel spam. For this, set `deleteMessages` to `true`. Make sure the bot has the right permissions.
 + To let the bot stay in the channel after playing sounds to reduce noise, you can set the `stayInChannel` configuration option. You can order the bot to leave the channel with `!leave`.
-  + To set a custom timeout with `stayInChannel`, specify the `timeout` configuration option in minutes. 
+  + To set a custom timeout with `stayInChannel`, specify the `timeout` configuration option in minutes. For the bot to always stay in the channel, specify 0.
 + If you are super paranoid about the bot listening to you, you can set `deafen` to `true`.
 + You can set the bot's activity via the `game` options.
 
