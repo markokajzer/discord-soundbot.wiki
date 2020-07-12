@@ -9,6 +9,7 @@
   + To set a custom timeout with `stayInChannel`, specify the `timeout` configuration option in minutes. For the bot to always stay in the channel, specify 0.
 + If you are super paranoid about the bot listening to you, you can set `deafen` to `true`.
 + You can set the bot's activity via the `game` options.
++ By default, only admins can manage (rename, remove) sounds. This is configurable via the `elevatedRoles` option.
 
 
 ## Additional Commands
