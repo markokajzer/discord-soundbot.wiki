@@ -21,7 +21,7 @@ If you have a machine that runs Linux, or macOS, or you have a Raspberry Pi lyin
 
 4. Take a look at the `config.example.json` file inside the `config` folder. Copy it to `config.json`, change the configuration to your liking and enter your `Client ID` and `Token` as described [[ here | Setting-up-a-Discord-Application ]].
 
-5. Since the bot is using voice functionality, you will need to install [FFmpeg](https://www.ffmpeg.org/). Follow [this](https://ffmpeg.zeranoe.com/builds/) link and click on `Download Build`.
+5. Since the bot is using voice functionality, you will need to install [FFmpeg](https://www.ffmpeg.org/). Follow [this link](https://github.com/ShareX/FFmpeg/releases/latest) and download the `win64` build.
 
     <img src="https://i.imgur.com/7oazjAM.png" alt="Step 5" width="500">
 
