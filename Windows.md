@@ -25,7 +25,7 @@ If you have a machine that runs Linux, or macOS, or you have a Raspberry Pi lyin
 
     <img src="https://i.imgur.com/7oazjAM.png" alt="Step 5" width="500">
 
-6. The downloaded archive will have a `bin` folder with three files in it. Copy those files into the soundbot folder as depicted below.
+6. The downloaded archive will have a `bin` folder a single file in it. Copy that files **into the root of the soundbot folder** as depicted below.
 
     <img src="https://i.imgur.com/0TkdYuI.png" alt="Step 6" width="350">  
     <img src="https://i.imgur.com/NYvqBih.png" alt="Step 6" width="350">  
